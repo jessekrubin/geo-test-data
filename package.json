@@ -25,7 +25,7 @@
     "fmtc": "prettier --check ."
   },
   "devDependencies": {
-    "@jsse/eslint-config": "^0.9.34",
+    "@jsse/eslint-config": "^0.9.35",
     "@types/node": "^24.19.4",
     "eslint": "^10.16.0",
     "jsonc-eslint-parser": "^3.3.2",
